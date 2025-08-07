@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HPMA115S0
 Library for Honeywell's Particle Sensor (HPMA115S0-XXX)
 
@@ -11,3 +12,7 @@ This fork provides some debugging functionality (printing more information to th
 `// #define DEBUG`
 
 An additional example with a hardware serial for the Arduino Mega will be provided.
+=======
+# arduino_esp32_codes
+this repository consists of codes for various programs which could be easily run on esp32 and arduino uno
+>>>>>>> a58e1e83e83e85a99b284a084d528badebfcb57f
